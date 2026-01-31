@@ -18,7 +18,7 @@ def verify_totp(code: str | None) -> None:
     if totp is None:
         raise HTTPException(status_code=500, detail="TOTP is required but secret is missing")
 
-    if not code or not totp.verify(code):
+    if not code or not totp.verify(code, valid_window=1):
         raise HTTPException(status_code=401, detail="Invalid OTP")
 
 

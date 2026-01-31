@@ -5,6 +5,7 @@ description = "Utility APIs for automation"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "python-dotenv>=1.0.1",
     "fastapi>=0.128.0",
     "pyotp>=2.9.0",
     "uvicorn[standard]>=0.30.0",

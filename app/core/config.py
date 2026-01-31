@@ -1,11 +1,15 @@
 import os
+from pathlib import Path
 
+from dotenv import load_dotenv
+
+BASE_DIR = Path(__file__).resolve().parent.parent.parent
+load_dotenv(BASE_DIR / ".env")
 
 def _get_bool(value: str | None, default: bool = False) -> bool:
     if value is None:
         return default
     return value.strip().lower() in {"1", "true", "yes", "y", "on"}
-
 
 class Settings:
     PROJECT_NAME = os.getenv("PROJECT_NAME", "util-apis")
