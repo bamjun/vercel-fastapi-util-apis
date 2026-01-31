@@ -33,3 +33,9 @@ uvicorn main:app --reload
 api/index.py
 vercel.json
 ```
+
+## create TOTP_SECRET key
+
+```
+uv run python -c "import pyotp; print(pyotp.random_base32())"
+```
