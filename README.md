@@ -24,3 +24,12 @@ uvicorn main:app --reload
 
 - `REQUIRE_TOTP=true`인데 `TOTP_SECRET`가 없으면 500 에러가 발생합니다.
 - Apps Script에서 TOTP를 생성해 붙이는 방식으로 자동 호출이 가능합니다.
+
+
+## Deploy to vercel
+
+- vercel 배포용 파일
+```
+api/index.py
+vercel.json
+```
